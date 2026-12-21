@@ -8,8 +8,8 @@
 
 <br/>
 
-<a href="https://rgbquxian.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-6366f1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://rgbquxian.github.io/huawei-slogan-archive/"><img src="https://img.shields.io/badge/Huawei%20Slogan%20Archive-Online-006c53?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Huawei Slogan Archive" /></a>
+<a href="https://rgbquxian.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-6366f1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:rgbquxian@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
@@ -22,7 +22,7 @@
 
 ## 🧑‍💻 关于我
 
-- 🔭 一名热爱技术的开发者，喜欢把想法变成真正可用的产品
+- 🔭 整理历代华为手机宣传语，做点小工具；喜欢把想法变成真正可用的产品
 - 🌱 正在持续打磨 **Web 开发** 与 **自动化工作流**，保持对新技术的敏感与好奇
 - 🗂️ 业余时间喜欢整理资料与做点小工具，让信息更好查、更好用
 - 💬 相信好的产品源于对细节的坚持：清晰的代码、顺畅的交互、对真实需求的理解
@@ -60,8 +60,8 @@
 
 | 项目 | 简介 | 技术 | 在线体验 |
 | --- | --- | --- | --- |
+| 🔥 **[华为手机宣传语图鉴](https://github.com/RGBquxian/huawei-slogan-archive)** | 收录 2012–2026 年 184 款华为/荣耀机型的宣传语与产品图，可搜索、可编辑、可导出 Excel 的单文件图鉴 | HTML · CSS · JavaScript · IndexedDB | [访问](https://rgbquxian.github.io/huawei-slogan-archive/) |
 | **[个人作品集网站](https://github.com/RGBquxian/portfolio)** | 零依赖的单页个人主页，支持深浅色主题、响应式布局，GitHub Actions 自动部署 | HTML · CSS · JavaScript · Actions | [访问](https://rgbquxian.github.io/portfolio/) |
-| **[华为手机宣传语图鉴](https://github.com/RGBquxian/huawei-slogan-archive)** | 收录 2012–2026 年 184 款华为/荣耀机型的宣传语与产品图，可搜索、可编辑、可导出 Excel 的单文件图鉴 | HTML · CSS · JavaScript · IndexedDB | [访问](https://rgbquxian.github.io/huawei-slogan-archive/) |
 
 ## ✨ 座右铭
 
