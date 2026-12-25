@@ -1,74 +1,19 @@
-<div align="center">
+# Hi there 👋
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=190&section=header&text=RGBquxian&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20Learner&descAlignY=57&descSize=17" alt="RGBquxian" />
+## About me
 
-<a href="https://github.com/RGBquxian">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+RGBquxian+%F0%9F%91%8B;Turning+ideas+into+real+products+%E2%9C%A8;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+喜欢折腾系统铃声和本地小工具的普通玩家。
 
-<br/>
+主要在做 **[系统铃声档案馆（RingtoneArchive）](https://github.com/RGBquxian/RingtoneArchive)**：一个非官方的本地铃声目录与试听工具——把上千个铃声压缩包变成能搜、能听、能收藏的私人档案馆：免解压试听、原创封面、热门榜单、手机扫码访问；纯本地读取素材、**不含音频**、不上传数据。
 
-<a href="https://rgbquxian.github.io/huawei-slogan-archive/"><img src="https://img.shields.io/badge/Huawei%20Slogan%20Archive-Online-006c53?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Huawei Slogan Archive" /></a>
-<a href="https://rgbquxian.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-6366f1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:rgbquxian@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+平时写点 Python（尽量只用标准库）和纯静态前端，需要时用 PyInstaller / WebView2 / Inno Setup 打包成 Windows 桌面程序。
 
-<br/><br/>
+## 🏁 Some cool stuff to look into
 
-<img src="https://komarev.com/ghpvc/?username=RGBquxian&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile views" />
+- **[RingtoneArchive](https://github.com/RGBquxian/RingtoneArchive)** — 系统铃声档案馆：1,103 个整包 / 130,107 条音频的离线目录页与试听工具（Windows 10/11 x64，MIT）
+  [![Release](https://img.shields.io/github/v/release/RGBquxian/RingtoneArchive?label=release&color=2f6f4f)](https://github.com/RGBquxian/RingtoneArchive/releases/latest)
+  [![License](https://img.shields.io/github/license/RGBquxian/RingtoneArchive?color=2f6f4f)](https://github.com/RGBquxian/RingtoneArchive/blob/main/LICENSE)
 
-</div>
+> 所有项目均为个人非官方作品，与各手机品牌方无隶属或合作关系；详见各仓库的 `NOTICE.md`。
 
----
-
-## 🧑‍💻 关于我
-
-- 🔭 整理历代华为手机宣传语，做点小工具；喜欢把想法变成真正可用的产品
-- 🌱 正在持续打磨 **Web 开发** 与 **自动化工作流**，保持对新技术的敏感与好奇
-- 🗂️ 业余时间喜欢整理资料与做点小工具，让信息更好查、更好用
-- 💬 相信好的产品源于对细节的坚持：清晰的代码、顺畅的交互、对真实需求的理解
-- 📫 欢迎交流合作：**rgbquxian@gmail.com**
-
-## 🛠️ 技术栈
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
-## 📊 GitHub 数据
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RGBquxian&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RGBquxian&layout=compact&theme=tokyonight&hide_border=true&locale=cn&langs_count=6" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=RGBquxian&theme=tokyonight&hide_border=true&locale=zh" alt="GitHub Streak" />
-
-</div>
-
-## 🚀 精选项目
-
-| 项目 | 简介 | 技术 | 在线体验 |
-| --- | --- | --- | --- |
-| 🔥 **[华为手机宣传语图鉴](https://github.com/RGBquxian/huawei-slogan-archive)** | 收录 2012–2026 年 184 款华为/荣耀机型的宣传语与产品图，可搜索、可编辑、可导出 Excel 的单文件图鉴 | HTML · CSS · JavaScript · IndexedDB | [访问](https://rgbquxian.github.io/huawei-slogan-archive/) |
-| **[个人作品集网站](https://github.com/RGBquxian/portfolio)** | 零依赖的单页个人主页，支持深浅色主题、响应式布局，GitHub Actions 自动部署 | HTML · CSS · JavaScript · Actions | [访问](https://rgbquxian.github.io/portfolio/) |
-
-## ✨ 座右铭
-
-<div align="center">
-
-> **Keep learning. Keep building. Keep shipping.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6366f1&height=110&section=footer" alt="footer" />
-
-</div>
+Have a look at pinned projects below.
